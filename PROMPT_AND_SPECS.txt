@@ -1,0 +1,76 @@
+================================================================
+SHELFCUT — SAVED ORIGINAL PROMPT, DISCUSSION & FUTURE PLANS
+================================================================
+
+1. ORIGINAL PROMPT (VERBATIM)
+----------------------------------------------------------------
+im going to give you a google sheet with all my info, and will add future info of all the movies in my collection, i want you to build and app or local file, viewable on github maybe for anyone that creates a virutal 3d library that pulls dvd cover or titles from google images or imdb or some kind of database, so it can be webgl or and idnex file or whjatever, but it will have my movie collection organized on a virtual 3d shelf where you can hover over each mvoe to see details like a hand grabbing it off like hmmm maybe this one? and then also has a filter to search things, genres, years, vibes etc, but a rolutee where you can input two peoples names and each person can randomly generate (rng whoel collection) 3 choices, and then out of the 3 you elminate one fro meach person until you get two choice left and then pick which to watch btween the 3, then i want a bracket mode wher eit popular the list with 16-32 moivies, and you at home decide which movie goes to the next round to be the final pick to watch- liek cant decide what to watch here you go? and then as time goes on if i get a new movie i can just type in the movie to add to colelctipon and it all stores in a database like sheet or something?, but i alwaso want a text document of this prompt saved and wants for future prompts and isntruction
+
+2. FOLLOW-UP EXPORT, MOBILE/PC & LOG PROMPT (VERBATIM)
+----------------------------------------------------------------
+okay but i want to export this for github to host a free site of this, tyo work on mobile and pc and to have all my films, and to save this in a log so do all that and the ngive me a text file of future plans and all discussed here as well
+
+3. EVERYTHING DISCUSSED & IMPLEMENTED
+----------------------------------------------------------------
+- Virtual 3D WebGL DVD Library (Three.js) for PC & Mobile:
+  Walnut bookcase, brass hardware, optical disc edge peeks, hover (PC)
+  and tap (Mobile) grab-off-shelf pull/tilt animation + inspection bar.
+- Search & Multi-Facet Filter Bar:
+  Filter by search query, genre, vibe, decade, and watched status.
+- Two-Player Movie Roulette:
+  2 player names -> 3 random picks each -> eliminate 1 per player ->
+  Final Showdown / tie-breaker winner.
+- 16-32 Movie Tournament Bracket:
+  Single-elimination tournament tree with matchup comparison arena.
+- Full 670-Title Collection + Real IMDb/TVMaze/Wikipedia Covers:
+  Imported all 670 films & TV seasons from your personal sheet, enriched
+  with real box/poster art, missing years/directors/genres, 48-case 3D
+  shelf bay pagination (14 bays), and lazy WebGL cover textures for
+  smooth Mobile & PC performance.
+- Quick Add Movie + Live Cover & Metadata Lookup:
+  Auto-fills cover art, director, year, genres, runtime & vibes via
+  IMDb, Wikipedia, TVMaze & iTunes (plus optional TMDB_API_KEY) on server,
+  or direct CORS APIs on static GitHub Pages.
+- Google Sheets Sync + Free GitHub Pages Hosting:
+  OAuth live Google Sheets sync, public CSV import (?sheet=ID support),
+  1-click collection.json export for GitHub (public/collection.json),
+  and automated GitHub Pages deployment (.github/workflows/deploy.yml).
+- Persistent Activity Log & Downloadable Future Plans Document:
+  Records collection updates, syncs, exports, and game winners, and
+  exports ShelfCut-Future-Plans-and-Log.txt + FUTURE_PLANS_AND_LOG.txt.
+
+4. HOW TO HOST FREE ON GITHUB PAGES (MOBILE & PC)
+----------------------------------------------------------------
+Step 1: Export all your films:
+  Open "Google Sheets" in ShelfCut -> click "Export collection.json".
+  Save that file as public/collection.json inside your GitHub repo
+  (or pass ?sheet=YOUR_PUBLIC_SHEET_ID in the URL).
+Step 2: Push this repo to GitHub.
+Step 3: Open GitHub Repo -> Settings -> Pages -> Source: GitHub Actions.
+Step 4: Open https://<your-username>.github.io/<your-repo>/ on PC & Phone.
+
+5. FUTURE PLANS & COPY-PASTE PROMPTS
+----------------------------------------------------------------
+Plan A — Multi-Room Themes & Custom Shelf Finishes:
+  "Add room themes to ShelfCut (Mid-Century Walnut, Video Store Neon,
+  Minimalist Oak) with customizable cases-per-row and drag-and-drop spine
+  reordering saved back to my Google Sheet."
+
+Plan B — Watch History & Couple Stats Tab:
+  "Log every Roulette winner and Bracket champion into a dedicated 'Watch
+  History' tab in my Google Sheet, and add a Stats view showing total
+  movies watched, favorite genres, and win streaks."
+
+Plan C — Phone Camera UPC Barcode Scanner & Letterboxd Importer:
+  "Add a mobile camera DVD/Blu-ray UPC barcode scanner to auto-add discs
+  in seconds, plus a Letterboxd CSV watchlist importer that tags vibes."
+
+Plan D — Installable Offline PWA + Custom Box-Art Upload:
+  "Turn ShelfCut into an installable Progressive Web App (PWA) for iOS
+  and Android home screens, and allow uploading custom box-art photos
+  for rare/out-of-print editions."
+
+Plan E — Friend Watch-Party Voting Link:
+  "Add a shareable watch-party poll link where friends can vote on a 4-film
+  shortlist or an 8-film mini-bracket from their phones in real time."
+================================================================

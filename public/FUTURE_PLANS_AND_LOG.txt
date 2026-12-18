@@ -1,0 +1,82 @@
+================================================================
+SHELFCUT — COMPLETE SESSION LOG, DISCUSSION & FUTURE PLANS
+================================================================
+
+Project: ShelfCut (Virtual 3D WebGL DVD Library + Google Sheets Sync)
+Target Platforms: Free Static Hosting on GitHub Pages (Mobile & PC)
+
+----------------------------------------------------------------
+1. SUMMARY OF EVERYTHING DISCUSSED
+----------------------------------------------------------------
+- Built a 3D interactive WebGL bookshelf (Three.js) where physical DVD,
+  Blu-ray, 4K UHD, and Criterion cases sit on walnut shelves.
+- Hovering on PC or tapping on mobile slides and tilts a DVD case off the
+  shelf ("like a hand grabbing it off") and displays cover art & details.
+- Added search + filters for genre, vibe, decade/year, and watched status.
+- Added Two-Player Movie Roulette (2 names -> RNG 3 picks each -> veto 1
+  from each -> Final Showdown / tie-breaker).
+- Added 16-32 Movie Tournament Bracket ("can't decide what to watch?").
+- Added Quick Add Movie with automatic cover & metadata lookup (works
+  both with Express backend and statically on GitHub Pages via direct
+  Wikipedia & iTunes browser fallbacks).
+- Configured Google Sheets integration (OAuth sign-in, sheet tab selector,
+  create new sheet, append new movies, public CSV import, CSV backup).
+- Configured free GitHub Pages deployment (.github/workflows/deploy.yml),
+  relative Vite assets (base: './'), mobile touch orbit/pinch support,
+  public/collection.json loader so all your films ship with your GitHub
+  site, shareable ?sheet=ID support, and a persistent Activity Log.
+
+----------------------------------------------------------------
+2. HOW TO GET ALL YOUR FILMS ON MOBILE & PC FOR FREE ON GITHUB
+----------------------------------------------------------------
+Method 1 — Bundle All Films Into GitHub (No Login Needed Anywhere):
+  1. Load/add all your movies in ShelfCut (via Google Sheets or Add Movie).
+  2. Open "Google Sheets" -> click "Export collection.json".
+  3. Put that file at public/collection.json in your GitHub repository.
+  4. Push to GitHub and enable Settings -> Pages -> GitHub Actions.
+  5. Visit https://<username>.github.io/<repo>/ on your phone & PC —
+     your complete library loads automatically on every device!
+
+Method 2 — Live Public Google Sheet Link (?sheet=...):
+  1. Share your Google Sheet as "Anyone with the link can view".
+  2. Open "Google Sheets" in ShelfCut, paste your link, and copy the
+     generated ?sheet=... link to bookmark on mobile & PC.
+
+----------------------------------------------------------------
+3. FUTURE PLANS & NEXT BUILD ROADMAP
+----------------------------------------------------------------
+Phase 1 — Personalization & Shelf Aesthetics:
+  - Room themes (Mid-Century Walnut, Video Store Neon, Minimalist Oak).
+  - Drag-and-drop shelf ordering synced back to a "Shelf Order" column.
+  - Custom spine colors and uploaded photos for rare slipcovers/steelbooks.
+
+Phase 2 — Watch History & Analytics in Google Sheets:
+  - Auto-append every Roulette winner and Bracket champion to a second tab
+    ("Watch History") with date, players, and rating.
+  - Collection dashboard showing watched %, favorite directors, and decade mix.
+
+Phase 3 — Fast Mobile Capture & External Imports:
+  - Mobile camera UPC/EAN barcode scanner to add physical discs in seconds.
+  - Letterboxd watchlist CSV importer and IMDb list CSV importer.
+
+Phase 4 — Offline PWA & Watch-Party Mode:
+  - Service Worker + Web App Manifest for installing ShelfCut onto iOS and
+    Android home screens with offline shelf browsing.
+  - Live watch-party bracket voting link for friends.
+
+----------------------------------------------------------------
+4. BUILD & SESSION LOG
+----------------------------------------------------------------
+[2026-12-17T14:30:00Z] [BUILD] Built ShelfCut 3D WebGL DVD Library, Roulette,
+  Bracket, Add Movie lookup, and Google Sheets integration.
+[2026-12-17T14:55:00Z] [VERIFY] Calibrated 3D bookcase camera framing above
+  dock, fixed spine raycast picking, improved cover enrichment, verified
+  0 console errors on desktop & mobile viewports.
+[2026-12-17T15:12:00Z] [EXPORT] Configured GitHub Pages auto-deploy workflow,
+  relative Vite base ('./'), static client-side lookup & Sheet CSV fallbacks,
+  collection.json bundler, mobile touch orbit/tap UX, and persistent log.
+[2026-12-17T15:25:00Z] [SHELF] Imported all 670 personal titles from CSV,
+  enriched 100% with real IMDb/TVMaze/Wikipedia DVD cover art & metadata,
+  added lazy GPU cover textures + 14-bay 3D shelf pagination for Mobile & PC,
+  and upgraded live Quick Add lookup for future titles.
+================================================================
